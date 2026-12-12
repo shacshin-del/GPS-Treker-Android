@@ -1,0 +1,11 @@
+[versions]
+agp = "8.13.0"
+kotlin = "2.1.21"
+playServicesLocation = "21.3.0"
+
+[libraries]
+play-services-location = { module = "com.google.android.gms:play-services-location", version.ref = "playServicesLocation" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
